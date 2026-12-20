@@ -5,6 +5,7 @@ import { AppShell } from './components/layout/AppShell.jsx';
 import { ProtectedRoute } from './components/ProtectedRoute.jsx';
 import { Landing } from './pages/public/Landing.jsx';
 import { Preview } from './pages/public/Preview.jsx';
+import { VideoLesson } from './pages/public/VideoLesson.jsx';
 import { Login } from './pages/public/Login.jsx';
 import { Register } from './pages/public/Register.jsx';
 import { ForgotPassword } from './pages/public/ForgotPassword.jsx';
@@ -48,6 +49,7 @@ export function App() {
         <Route element={<PublicLayout />}>
           <Route index element={<Landing />} />
           <Route path="/preview" element={<Preview />} />
+          <Route path="/video" element={<VideoLesson />} />
         </Route>
 
         <Route path="/login" element={<Login />} />

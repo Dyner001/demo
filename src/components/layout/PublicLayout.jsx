@@ -32,6 +32,7 @@ export function PublicLayout() {
             <Link to="/#tinh-nang" onClick={() => setOpen(false)}>Tính năng</Link>
             <Link to="/#chuong-trinh" onClick={() => setOpen(false)}>Chương trình</Link>
             <Link to="/preview" onClick={() => setOpen(false)}>Xem thử bài học</Link>
+            <Link to="/video" onClick={() => setOpen(false)}>Video Cung – Cầu</Link>
             <Link to="/#vai-tro" onClick={() => setOpen(false)}>Dành cho ai</Link>
           </nav>
           <div className="public-header__actions">
@@ -88,6 +89,7 @@ export function PublicLayout() {
                 <li><Link to="/#chuong-trinh">Chương 1 – 4 vi mô</Link></li>
                 <li><Link to="/#chuong-trinh">Đo lường thu nhập quốc gia</Link></li>
                 <li><Link to="/preview">Đồ thị cung – cầu công khai</Link></li>
+                <li><Link to="/video">Video Cung – Cầu 20 giây</Link></li>
               </ul>
             </div>
             <div>

@@ -38,6 +38,7 @@ Trang đăng nhập có nút điền nhanh tài khoản demo.
 
 **Khách**
 - Trang chủ giới thiệu, xem trước bài học công khai
+- Trang `/video`: xem video 3D 20 giây "Cung – cầu và giá cân bằng" (thuyết minh tiếng Việt, phát tại chỗ bằng trình phát HTML5, kèm tóm tắt 4 cảnh và công thức đồ thị)
 - Đăng ký (tự đăng nhập sau khi đăng ký), đăng nhập, quên mật khẩu (mã demo `ECON-2468`)
 - Trang 403/404 hiển thị khi truy cập sai vai trò hoặc đường dẫn không tồn tại
 
@@ -94,3 +95,4 @@ src/
 
 - `npm run build` — build thành công (Vite 6.4.6, 1639 module). Có cảnh báo bundle > 500 kB, không chặn build.
 - Đã thao tác thử trên trình duyệt: đăng nhập/đăng xuất từng vai trò, chặn sai vai trò, đăng ký, quên mật khẩu, cập nhật hồ sơ, cài đặt; làm bài và nộp bài (chấm tự động 10/10, lời giải từng bước, lưu bền); giảng viên tạo/sửa bài tập, chấm và công bố điểm; quản trị tìm/tạo/khóa tài khoản (có xác nhận) và đăng nhập tài khoản bị khóa hiển thị đúng thông báo.
+- Trang `/video`: build với `VITE_BASE=/demo/`, phục vụ dưới đường dẫn `/demo/` và mở bằng Chrome headless — video tải được (HTTP 200, `video/mp4`, 19.1 MB), metadata 1920×1080, dài 20 s, phát được (`currentTime` tăng, không lỗi); menu desktop và menu mobile đều điều hướng tới trang, không tràn ngang trên màn hình 390 px.
